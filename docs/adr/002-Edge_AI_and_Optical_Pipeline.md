@@ -3,8 +3,13 @@
 ## Context
 The system needs to be able to detect people from its operating altitude of 40-50m. It needs to be able to "see" them on the ground, identify them as people and record their co-ordinates. This information needs to be accessible from a ground station.
 
-## Options
-### On-board (Edge) AI Processing
+## Considered Options
+* On-board (Edge) AI Processing
+* Ground Station AI Processing
+
+## Pros and Cons of Considered Options
+
+### On-board (edge) AI Processing
 * Pro - Having the AI run onboard the UAS means it can process every raw frame from the camera directly, and only transmit low-bandwidth MAVLink text and GPS packets
 * Pro Over rough terrain, live video links are likely to break up and drop packets. Having the AI process the frames directly on-board means people on the ground will not be missed due to poor bandwidth
 * Pro - The Raspberry Pi 5 running the AI can interact directly with the ArduPlane autopilot, allowing the aircraft to loiter around people the AI detects          automatically, lessening the need for manual interaction with the UAS
