@@ -2,7 +2,7 @@
 
 ## Context
 
-When selecting which type of airframe to use, the main decision drivers were good endurance for extended flight time, and the ability to carry the AI camera system and computer internally. These drivers meant I chose to ignore rotorcraft and quadcopters, as they lack internal bays and are inefficient for endurance flights. Secondary considerations were the ability to be hand-launched and belly-landed on rough/uneven surfaces, and how easy it is to break down and store for ease of transport.
+When selecting which type of airframe to use, the main decision drivers were good endurance for extended flight time, and the ability to carry the AI camera system and computer internally. These drivers meant I chose to ignore rotorcraft and quadcopters, as they lack internal bays and are inefficient for endurance flights. Secondary considerations were the ability to be hand launched and belly-landed on rough/uneven surfaces, and how easy it is to break down and store for ease of transport.
 
 ## Considered Options
 
@@ -20,7 +20,7 @@ When selecting which type of airframe to use, the main decision drivers were goo
 
 ### ZOHD Altus
 * Pro - Detachable wings and tail make it very easy to store/transport
-* Pro - Twin motors on mid-mounted wing make belly landings on uneven ground safer
+* Pro - Twin motors on mid-mounted wing allow for more safety when hand launching and belly landings on uneven ground
 * Con - Relatively short wingspan and twin motors reduce flight endurance
 * Con - Small internal bays would make all the necessary systems challenging
 
@@ -34,4 +34,4 @@ When selecting which type of airframe to use, the main decision drivers were goo
 
 ## Decision
 
-The AtomRC Dolphin was selected. Its two large internal bays allow for plenty of room for all the electronics, and its large wing area and single motor allow for efficent flight, extending endurance. While the rear-mounted motor means hand launches must be conducted more carefully to avoid injury, proper hand-launching techniques will ensure safety.
+I selected the AtomRC Dolphin as the airframe for the UAS. Its two large internal bays provide plenty of room for the electronics, and its large wing area and single motor allow for efficient flight, thus extending endurance. While the rear-mounted motor means hand launches must be conducted more carefully to avoid injury, proper hand launching techniques will ensure safety.
