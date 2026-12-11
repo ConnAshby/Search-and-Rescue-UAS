@@ -29,8 +29,8 @@ When selecting which type of airframe to use, the main decision drivers were goo
 * Pro - Large wing area and single motor allow for good flight endurance
 * Pro - Separate nose cone with camera cutout and space for associated electronics frees up space in         electronics bays for other equipment
 * Pro - Built-in landing skids make belly landings on rough/uneven ground safer
-*Pro - The wings and the v-tail are removable, making it very easy to store and transport
-*Con - Single rear-mounted motor means hand-launches require more care and attention
+* Pro - The wings and the v-tail are removable, making it very easy to store and transport
+* Con - Single rear-mounted motor means hand-launches require more care and attention
 
 ## Decision
 
