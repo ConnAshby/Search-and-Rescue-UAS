@@ -17,7 +17,7 @@ The system needs to be able to detect people from its operating altitude of 40-5
 
  ### Ground Station AI Processing
  * Pro - Having a laptop/tablet as a ground station allows for greater processing power and person detection, as it has greater RAM than a Raspberry Pi and can run more complex AIs
- * Pro - As the AI would be running on the ground station, the Raspberry Pi and AI HAT could be removed from the project entirely. This would reduce the cost of the project, and also remove approximately 81g of weight from the UAS, increasing endurance
+ * Pro - As the AI would be running on the ground station, the Raspberry Pi's AI HAT could be removed from the project entirely. This would reduce the cost of the project, and also remove approximately 30g of weight. Additionally, the Raspberry Pi's workload would be reduced, now only needing to transmit the camera system's video feed rather than having to process it first
  * Con - The AI would rely on the video feed being transmitted from the UAS. Over rough or mountainous terrain, the video feed could lose quality and drop out,     meaning the AI could struggle to detect people or fail to detect them entirely
  * Con - Separating the AI from the UAS would require manual input whenever a person is detected, in order to have the drone loiter around them and record its      co-ordinates
 
