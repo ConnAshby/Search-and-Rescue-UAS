@@ -70,29 +70,27 @@ As for the lenses, the 6mm offers the best balance between the amount of pixels 
 
 ### Core Formulas
 **1. Ground Sample Distance ($\text{GSD}$):**
-$$
-\text{GSD} = \frac{H \times p}{f} \times 100
-$$
+```math
+\(\text{GSD} = \frac{H \times p}{f} \times 100 \%\%\)MAGIT_PARSER_PROTECT%%```
 
 **2. Ground Swath Width ($W_{\text{ground}}$):**
-$$
-W_{\text{ground}} = \frac{\text{GSD} \times N_x}{100}
-$$
+```math
+\(W_{\text{ground}} = \frac\){\(\text{GSD} \times\) N_x}{100}
+```
 
 **3. Along-Track Footprint ($L_{\text{ground}}$):**
-$$
-L_{\text{ground}} = \frac{\text{GSD} \times N_y}{100}
-$$
+```math
+\(L_{\text{ground}} = \frac\){\(\text{GSD} \times\) N_y}{100}
+```
 
 **4. Grid Spacing ($S_{\text{grid}}$):**
-$$
-S_{\text{grid}} = W_{\text{ground}} \times (1 - \text{Overlap})
-$$
+```math
+\(S_{\text{grid}} = W_{\text{ground}} \times (1 - \text{Overlap}) \%\%\)MAGIT_PARSER_PROTECT%%```
 
 **5. Time in Frame ($t_{\text{frame}}$):**
-$$
-t_{\text{frame}} = \frac{L_{\text{ground}}}{v}
-$$
+```math
+\(t_{\text{frame}} = \frac{L_{\text{ground}}}\){v}
+```
 
 ## Worked Values
 For RPi HQ camera (Sony IMX477 sensor) and RPi 6mm Wide-Angle Lens, at 40 m altitude and 40 mph velocity
