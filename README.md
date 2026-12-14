@@ -1,4 +1,4 @@
-# Search-and-Rescue-UAS
+# Search and Rescue UAS
 
 ## Overview
 This project is a comparatively simple and cheap Uncrewed Aerial System, to autonomously detect people and record their GPS co-ordinates.
