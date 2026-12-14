@@ -1,4 +1,6 @@
-# Context
+# Autopilot and Telemetry
+
+## Context
 The aircraft requires autonomous flight control, capable of following precise "lawnmower" survey grids while maintaining a constant altitude and airspeed. The exact altitude and airspeed will be defined by the user and depend on the search profile; if searching in mountainous terrain, more altitude may be required to prevent the drone impacting the terrain; if the weather is predicted to degrade, the airspeed may be increased to search more quickly. 
 Additionally, the flight controller (FC) must maintain a low-latency, bidirectional data link with the Raspberry Pi (RPi), so the AI system can read real-time GPS/telemetry data to geotag locations of detected people and control the flight of the drone (e.g. switching to loiter mode when a person is detected).
 
