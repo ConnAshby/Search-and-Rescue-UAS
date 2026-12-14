@@ -112,29 +112,6 @@ $$S_{\text{grid}} = 41.9 \times (1 - 0.20) = \mathbf{33.5\text{ m}}$$
 **5. Time in Frame ($t_{\text{frame}}$):**
 
 $$t_{\text{frame}} = \frac{31.4}{17.88} = \mathbf{1.76\text{ s}}$$
-
-
-## Worked Values
-For RPi HQ camera (Sony IMX477 sensor) and RPi 6mm Wide-Angle Lens, at 40 m altitude and 40 mph velocity
-
-**Ground Sample Distance ($\text{GSD}$):**
-$$
-\text{GSD} = \frac{40 \times 1.55 \times 10^{-6}}{0.006} \times 100 = \mathbf{1.03\text{ cm/px}}
-$$
-
-**Ground Swath Width ($W_{\text{ground}}$):**
-$$
-W_{\text{ground}} = \frac{1.033 \times 4056}{100} = \mathbf{41.9\text{ m}}
-$$
-
-**Along-Track Footprint ($L_{\text{ground}}$):**
-$$
-L_{\text{ground}} = \frac{1.033 \times 3040}{100} = \mathbf{31.4\text{ m}}
-$$
-
-**Grid Spacing ($S_{\text{grid}}$):**
-$$
-S_{\text{grid}} = 41.9 \times (1 - 0.20) = \mathbf{33.5\text{ m}}
 $$
 
 **Time in Frame ($t_{\text{frame}}$):**
