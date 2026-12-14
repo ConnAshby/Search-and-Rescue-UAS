@@ -69,21 +69,50 @@ As for the lenses, the 6mm offers the best balance between the amount of pixels 
 * Side Overlap - 20%
 
 ### Core Formulas
-1. Ground Sample Distance (\(\text{GSD}\)):
-\(\text{GSD}=\frac{H\times p}{f}\times 100\)
+**1. Ground Sample Distance ($\text{GSD}$):**
 
-2. Ground Swath Width (\(W_{\text{ground}}\)):
-\(W_{\text{ground}}=\frac{\text{GSD}\times N_{x}}{100}\)
+$$\text{GSD} = \frac{H \times p}{f} \times 100$$
 
-3. Along-Track Footprint (\(L_{\text{ground}}\)):
-\(L_{\text{ground}}=\frac{\text{GSD}\times N_{y}}{100}\)
+**2. Ground Swath Width ($W_{\text{ground}}$):**
 
-4. Grid Spacing (\(S_{\text{grid}}\)):
-\(S_{\text{grid}}=W_{\text{ground}}\times (1-\text{Overlap})\)
+$$W_{\text{ground}} = \frac{\text{GSD} \times N_x}{100}$$
 
-5. Time in Frame (\(t_{\text{frame}}\)):
-\(t_{\text{frame}}=\frac{L_{\text{ground}}}{v}\)
-```
+**3. Along-Track Footprint ($L_{\text{ground}}$):**
+
+$$L_{\text{ground}} = \frac{\text{GSD} \times N_y}{100}$$
+
+**4. Grid Spacing ($S_{\text{grid}}$):**
+
+$$S_{\text{grid}} = W_{\text{ground}} \times (1 - \text{Overlap})$$
+
+**5. Time in Frame ($t_{\text{frame}}$):**
+
+$$t_{\text{frame}} = \frac{L_{\text{ground}}}{v}$$
+
+---
+
+### Worked Values for Chosen 6mm Lens ($H = 40\text{ m}$, $v = 40\text{ mph} \approx 17.88\text{ m/s}$)
+
+**1. Ground Sample Distance ($\text{GSD}$):**
+
+$$\text{GSD} = \frac{40 \times 1.55 \times 10^{-6}}{0.006} \times 100 = \mathbf{1.03\text{ cm/px}}$$
+
+**2. Ground Swath Width ($W_{\text{ground}}$):**
+
+$$W_{\text{ground}} = \frac{1.033 \times 4056}{100} = \mathbf{41.9\text{ m}}$$
+
+**3. Along-Track Footprint ($L_{\text{ground}}$):**
+
+$$L_{\text{ground}} = \frac{1.033 \times 3040}{100} = \mathbf{31.4\text{ m}}$$
+
+**4. Grid Spacing ($S_{\text{grid}}$):**
+
+$$S_{\text{grid}} = 41.9 \times (1 - 0.20) = \mathbf{33.5\text{ m}}$$
+
+**5. Time in Frame ($t_{\text{frame}}$):**
+
+$$t_{\text{frame}} = \frac{31.4}{17.88} = \mathbf{1.76\text{ s}}$$
+
 
 ## Worked Values
 For RPi HQ camera (Sony IMX477 sensor) and RPi 6mm Wide-Angle Lens, at 40 m altitude and 40 mph velocity
