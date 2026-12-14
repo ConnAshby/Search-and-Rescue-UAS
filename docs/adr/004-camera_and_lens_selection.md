@@ -113,8 +113,3 @@ $$S_{\text{grid}} = 41.9 \times (1 - 0.20) = \mathbf{33.5\text{ m}}$$
 
 $$t_{\text{frame}} = \frac{31.4}{17.88} = \mathbf{1.76\text{ s}}$$
 $$
-
-**Time in Frame ($t_{\text{frame}}$):**
-$$
-t_{\text{frame}} = \frac{31.4}{17.88} = \mathbf{1.76\text{ s}}
-$$
