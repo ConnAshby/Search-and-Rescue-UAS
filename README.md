@@ -9,3 +9,6 @@ The system consists of off-the-shelf components, which can be easily purchased o
 
 ## System Architecture Diagram
 ![System Architecture Diagram](docs/images/system-architecture-diagram.png)
+
+## Bill of Components
+![System Architecture Diagram](docs/images/bill-of-components.png)
