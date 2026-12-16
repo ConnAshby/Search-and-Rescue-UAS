@@ -15,7 +15,7 @@ The intended use of this project is to aid lowland and mountain rescue charities
 * **[Power Distribution and Isolation](docs/adr/ADR-003-power-distribution-and-isolation.md)**
 * **[Camera and Lens Selection](docs/adr/ADR-004-camera-and-lens-selection.md)**
 * **[Autopilot and Telemetry](docs/adr/ADR-005-autopilot-and-telemetry.md)**
-*  
+  
 ### System Architecture Diagram
 ![System Architecture Diagram](docs/images/system-architecture-diagram.png)
 
