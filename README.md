@@ -15,6 +15,14 @@ The intended use of this project is to aid lowland and mountain rescue charities
 * **[Power Distribution and Isolation](docs/adr/ADR-003-power-distribution-and-isolation.md)**
 * **[Camera and Lens Selection](docs/adr/ADR-004-camera-and-lens-selection.md)**
 * **[Autopilot and Telemetry](docs/adr/ADR-005-autopilot-and-telemetry.md)**
+
+## License & Attribution
+
+This project's original software, MAVLink autonomy controller, system architecture diagrams, and Architecture Decision Records (ADRs) are released under the **MIT License** — see the [LICENSE](LICENSE) file for full details.
+
+If you use, fork, or build upon this work, please retain the original copyright notice and credit the author:
+
+> **Conn Ashby** (2026). *Search and Rescue UAS*. GitHub: [https://github.com/ConnAshby/Search-and-Rescue-UAS]
   
 ### System Architecture Diagram
 ![System Architecture Diagram](docs/images/system-architecture-diagram.png)
